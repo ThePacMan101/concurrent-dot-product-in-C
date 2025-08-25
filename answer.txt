@@ -1,0 +1,217 @@
+Respostas: 
+Usando 1 thread(s) e um vetor de tamanho 100:
+
+produto interno (sequencial) = 20.033070
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 20.033070
+tempo (concorrente): 0.40 ms
+erro = -0.0000000000
+------------------------------------------------
+Usando 1 thread(s) e um vetor de tamanho 200000:
+
+produto interno (sequencial) = 50012.582031
+tempo (sequencial): 2.00 ms
+
+produto interno (concorrente) = 50012.582031
+tempo (concorrente): 8.40 ms
+erro = -0.0000000000
+------------------------------------------------
+Usando 1 thread(s) e um vetor de tamanho 1000000:
+
+produto interno (sequencial) = 249657.390625
+tempo (sequencial): 5.00 ms
+
+produto interno (concorrente) = 249657.406250
+tempo (concorrente): 2.60 ms
+erro = 0.0000000626
+------------------------------------------------
+Usando 1 thread(s) e um vetor de tamanho 50000000:
+
+produto interno (sequencial) = 10486120.000000
+tempo (sequencial): 124.00 ms
+
+produto interno (concorrente) = 10486120.000000
+tempo (concorrente): 130.20 ms
+erro = -0.0000000000
+------------------------------------------------
+Usando 4 thread(s) e um vetor de tamanho 100:
+
+produto interno (sequencial) = 20.033070
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 20.033066
+tempo (concorrente): 0.00 ms
+erro = 0.0000001904
+------------------------------------------------
+Usando 4 thread(s) e um vetor de tamanho 200000:
+
+produto interno (sequencial) = 50012.582031
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 50013.156250
+tempo (concorrente): 0.00 ms
+erro = 0.0000114815
+------------------------------------------------
+Usando 4 thread(s) e um vetor de tamanho 1000000:
+
+produto interno (sequencial) = 249657.390625
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 249692.343750
+tempo (concorrente): 4.40 ms
+erro = 0.0001400044
+------------------------------------------------
+Usando 4 thread(s) e um vetor de tamanho 50000000:
+
+produto interno (sequencial) = 10486120.000000
+tempo (sequencial): 125.00 ms
+
+produto interno (concorrente) = 12288758.000000
+tempo (concorrente): 43.40 ms
+erro = 0.1719070543
+------------------------------------------------
+Usando 8 thread(s) e um vetor de tamanho 100:
+
+produto interno (sequencial) = 20.033070
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 19.072927
+tempo (concorrente): 0.00 ms
+erro = 0.0479278590
+------------------------------------------------
+Usando 8 thread(s) e um vetor de tamanho 200000:
+
+produto interno (sequencial) = 50012.582031
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 50013.128906
+tempo (concorrente): 0.00 ms
+erro = 0.0000109347
+------------------------------------------------
+Usando 8 thread(s) e um vetor de tamanho 1000000:
+
+produto interno (sequencial) = 249657.390625
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 249693.828125
+tempo (concorrente): 0.00 ms
+erro = 0.0001459500
+------------------------------------------------
+Usando 8 thread(s) e um vetor de tamanho 50000000:
+
+produto interno (sequencial) = 10486120.000000
+tempo (sequencial): 110.00 ms
+
+produto interno (concorrente) = 12437869.000000
+tempo (concorrente): 46.40 ms
+erro = 0.1861268992
+------------------------------------------------
+Usando 10 thread(s) e um vetor de tamanho 100:
+
+produto interno (sequencial) = 20.033070
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 20.033068
+tempo (concorrente): 0.40 ms
+erro = 0.0000000952
+------------------------------------------------
+Usando 10 thread(s) e um vetor de tamanho 200000:
+
+produto interno (sequencial) = 50012.582031
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 50013.121094
+tempo (concorrente): 0.80 ms
+erro = 0.0000107785
+------------------------------------------------
+Usando 10 thread(s) e um vetor de tamanho 1000000:
+
+produto interno (sequencial) = 249657.390625
+tempo (sequencial): 3.00 ms
+
+produto interno (concorrente) = 249693.781250
+tempo (concorrente): 1.80 ms
+erro = 0.0001457623
+------------------------------------------------
+Usando 10 thread(s) e um vetor de tamanho 50000000:
+
+produto interno (sequencial) = 10486120.000000
+tempo (sequencial): 132.00 ms
+
+produto interno (concorrente) = 12457781.000000
+tempo (concorrente): 50.80 ms
+erro = 0.1880257903
+------------------------------------------------
+Usando 20 thread(s) e um vetor de tamanho 100:
+
+produto interno (sequencial) = 20.033070
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 20.033064
+tempo (concorrente): 3.60 ms
+erro = 0.0000002856
+------------------------------------------------
+Usando 20 thread(s) e um vetor de tamanho 200000:
+
+produto interno (sequencial) = 50012.582031
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 50013.109375
+tempo (concorrente): 2.60 ms
+erro = 0.0000105442
+------------------------------------------------
+Usando 20 thread(s) e um vetor de tamanho 1000000:
+
+produto interno (sequencial) = 249657.390625
+tempo (sequencial): 13.00 ms
+
+produto interno (concorrente) = 249694.671875
+tempo (concorrente): 0.00 ms
+erro = 0.0001493296
+------------------------------------------------
+Usando 20 thread(s) e um vetor de tamanho 50000000:
+
+produto interno (sequencial) = 10486120.000000
+tempo (sequencial): 121.00 ms
+
+produto interno (concorrente) = 12488444.000000
+tempo (concorrente): 44.80 ms
+erro = 0.1909499414
+------------------------------------------------
+Usando 100 thread(s) e um vetor de tamanho 100:
+
+produto interno (sequencial) = 20.033070
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 20.033070
+tempo (concorrente): 9.20 ms
+erro = -0.0000000000
+------------------------------------------------
+Usando 100 thread(s) e um vetor de tamanho 200000:
+
+produto interno (sequencial) = 50012.582031
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 50013.136719
+tempo (concorrente): 6.20 ms
+erro = 0.0000110910
+------------------------------------------------
+Usando 100 thread(s) e um vetor de tamanho 1000000:
+
+produto interno (sequencial) = 249657.390625
+tempo (sequencial): 0.00 ms
+
+produto interno (concorrente) = 249694.656250
+tempo (concorrente): 8.60 ms
+erro = 0.0001492671
+------------------------------------------------
+Usando 100 thread(s) e um vetor de tamanho 50000000:
+
+produto interno (sequencial) = 10486120.000000
+tempo (sequencial): 132.00 ms
+
+produto interno (concorrente) = 12500229.000000
+tempo (concorrente): 48.40 ms
+erro = 0.1920738080
+------------------------------------------------
